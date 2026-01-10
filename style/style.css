@@ -139,7 +139,6 @@ body{
     display: inline-flex;
     align-items: center;
     justify-content: center;
-
     font-size: 16px;
     color: #ffffff;
     cursor: pointer;
@@ -149,12 +148,10 @@ body{
     width: 84%;
     max-width: 1360px;
     margin: 0 auto;
-
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-
     padding-bottom: 120px;
 }
 
@@ -194,15 +191,12 @@ body{
 #notes .notes-card {
     width: 322px;
     height: 300px;
-
     padding: 24px;
     padding-top: 69.5px;
-
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
-
     border-radius: 8px;
     box-shadow: 0 0 8px rgba(0, 0, 0, 0.06);
 }
@@ -210,23 +204,13 @@ body{
 #notes .icon-circle {
     width: 60px;
     height: 60px;
-
     background: rgba(249, 85, 85, 1);
     border-radius: 50%;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     overflow: hidden;
     margin-bottom: 16px;
-}
-
-#notes .icon-circle img {
-    width: 32px;
-    height: 32px;
-    object-fit: contain;
-    display: block;
 }
 
 #notes .notes-card-title {
@@ -234,18 +218,23 @@ body{
     font-size: 24px;
     margin-bottom: 16px;
 }
+#notes .icon-circle img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    display: block;
+}
 
 #notes .notes-card-text {
     font-weight: 400;
     font-size: 16px;
 }
 
-.color-dark-blue {
-    color: #0F2748;
-}
-
 .color-light-blue {
     color: #4F6F9F;
+}
+.color-dark-blue {
+    color: #0F2748;
 }
 #notes .notes-card-grid {
     display: flex;
@@ -254,6 +243,153 @@ body{
     flex-wrap: nowrap;
 }
 
+#second-brain .second-brain-wrapper {
+    width: 84%;
+    max-width: 1360px;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding-bottom: 120px;
+    display: flex;
+}
+#second-brain .kb-image img {
+    max-width: 100%;
+    height: auto;
+}
+#second-brain .kb-content .kb-label {
+    color: #30B868;
+    font-weight: 500;
+    font-size: 16px;
+    padding-bottom: 16px;
+}
+#second-brain .kb-content .kb-title {
+    font-weight: 700;
+    font-size: 48px;
+    padding-bottom: 16px;
+}
+
+#second-brain .kb-content .kb-description {
+    font-weight: 400;
+    font-size: 16px;
+    padding-bottom: 40px;
+}
+#second-brain .kb-content .kb-feature-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    padding-bottom: 16px;
+}
+#second-brain .kb-content .kb-feature-list p {
+    font-weight: 500;
+    font-size: 16px;
+    color: rgba(0, 25, 49, 1);
+}
+#second-brain .kb-content .kb-feature-list img {
+    width: 20px;
+    height: 20px;
+}
+#early-access .early-access-wrapper {
+    display: flex;
+    width: 84%;
+    max-width: 1360px;
+    margin: 0 auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #F7F6F2;
+    padding-top: 80px;
+}
+#early-access .early-access-title {
+    font-size: 48px;
+    font-weight: 700;
+    padding-bottom: 16px;
+}
+#early-access .early-access-subtitle {
+    font-size: 16px;
+    font-weight: 400;
+    padding-bottom: 24px;
+    max-width: 720px;
+    text-align: center;
+}
+#early-access .early-access-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: #30B868;
+    border: 1px solid #30B868;
+    border-radius: 4px;
+    padding: 8px 16px;
+    font-size: 16px;
+    color: #ffffff;
+    text-align: center;
+    cursor: pointer;
+}
+#early-access .early-access-note {
+    font-size: 16px;
+    padding-top: 16px;
+    padding-bottom: 80px;
+    font-weight: 400;
+}
+
+footer {
+  width: 100%;
+  background: #001931;
+  margin-top: 120px;
+}
+
+.footer-container {
+  padding: 120px 0 30px;
+  color: #fff;
+}
+.logo-social {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 80px;
+}
+.logo {
+  max-width: 139px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo img {
+  width: 100%;
+  height: auto;
+}
+.social-part {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: left;
+}
+.social-icon {
+  display: flex;
+  gap: 16px;
+}
+.social-icon .icon {
+  width: 20px;
+  height: 20px;
+  background: #fff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.social-icon i {
+  color: #000;
+}
+.footer-container hr {
+  border: 1px solid #E5E7EB;
+  margin-bottom: 30px;
+}
+.copyright p {
+  text-align: center;
+  font-size: 18px;
+}
 
 
 
