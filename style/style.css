@@ -46,10 +46,215 @@ body{
 
 }
 
-.hero{
-    background-image: url('../assets/hero-bg.png');
-    height: 100vh;
-    background-size: cover;
-    background-position: center;
 
+#hero {
+    background-image: url(../assets/hero-bg.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    padding: 70px 120px 134px 120px;
 }
+
+
+#hero .hero-content {
+    width: 84%;
+    max-width: 1360px;
+    margin: 0 auto;
+}
+
+
+#hero .hero-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+
+#hero .green-text1 {
+    width: 229px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 8px 12px;
+    font-size: 16px;
+    font-weight: 500;
+
+    color: #30B868;
+    background-color: #ffffff;
+
+    border-radius: 50px;
+    margin-bottom: 16px;
+}
+
+#hero .hero-title h1 {
+    font-size: 72px;
+    font-weight: 700;
+    line-height: 84px;
+    margin-bottom: 16px;
+    text-align: center;
+    color: #ffffff;
+}
+
+#hero .green-text2 {
+    color: #30B868;
+}
+#hero .hero-title p {
+    font-size: 18px;
+    font-weight: 400;
+    color: #ffffff;
+    line-height: 24px;
+    text-align: center;
+}
+#hero .btn {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+#hero .btn-icon {
+    display: flex;
+    justify-content: center;
+}
+#hero .green-btn {
+    background-color: #30B868;
+    border: 1px solid #30B868;
+    border-radius: 4px;
+    padding: 12px 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 16px;
+    color: #ffffff;
+    cursor: pointer;
+}
+#hero .trans-btn {
+    background-color: transparent;
+    border: 1px solid #ffffff;
+    border-radius: 4px;
+    padding: 12px 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 16px;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+#notes .notes-wrapper {
+    width: 84%;
+    max-width: 1360px;
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding-bottom: 120px;
+}
+
+#notes .notes-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-bottom: 44px;
+}
+
+#notes .notes-title {
+    font-weight: 700;
+    font-size: 48px;
+    padding-top: 40px;
+    text-align: center;
+}
+
+#notes .notes-subtitle {
+    font-weight: 400;
+    font-size: 16px;
+    padding-top: 16px;
+    text-align: center;
+}
+
+#notes .notes-card-grid {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+#notes .notes-card-grid {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+#notes .notes-card {
+    width: 322px;
+    height: 300px;
+
+    padding: 24px;
+    padding-top: 69.5px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.06);
+}
+
+#notes .icon-circle {
+    width: 60px;
+    height: 60px;
+
+    background: rgba(249, 85, 85, 1);
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+    margin-bottom: 16px;
+}
+
+#notes .icon-circle img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    display: block;
+}
+
+#notes .notes-card-title {
+    font-weight: 600;
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+#notes .notes-card-text {
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.color-dark-blue {
+    color: #0F2748;
+}
+
+.color-light-blue {
+    color: #4F6F9F;
+}
+#notes .notes-card-grid {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+
+
+
+
+   
